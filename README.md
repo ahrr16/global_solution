@@ -73,5 +73,3 @@ Para os módulos funcionando em conformidade – 1= verdadeiro, ligado:
 Módulos funcionando corretamente  
 Para a situação inconsistente do módulo - 0 = falso, desligado: 
 ALERTA! Um ou mais módulos desligaram 
-
-LINK DO VÍDEO: https://youtu.be/JhUtyTGV2S0
